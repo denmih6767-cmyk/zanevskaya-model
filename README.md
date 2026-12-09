@@ -6,4 +6,6 @@
 
 Работает в любом современном браузере, на компьютере и на телефоне. Ничего устанавливать не нужно.
 
+**Версия для AnyLogic:** https://denmih6767-cmyk.github.io/zanevskaya-model/anylogic/Zanevskaya_ploshchad.zip — архив с файлом модели `Zanevskaya_ploshchad.alp` (AnyLogic 8.9+, подойдёт бесплатная Personal Learning Edition). Распаковать, открыть через «Файл → Открыть…», запустить эксперимент Simulation.
+
 Геометрия улиц и зданий: © участники OpenStreetMap, лицензия ODbL (https://www.openstreetmap.org/copyright).
